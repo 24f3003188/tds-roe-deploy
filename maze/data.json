@@ -1,1 +1,8 @@
-{"code": "tds-fedabbdbef", "orders": 14, "revenue": 3351, "top_item": "coffee", "version": 2, "currency": "INR"}
+{
+  "code": "tds-fedabbdbef",
+  "orders": 14,
+  "revenue": 3351,
+  "top_item": "coffee",
+  "version": 2,
+  "currency": "INR"
+}
